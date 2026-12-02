@@ -1,0 +1,6816 @@
+{
+ "sumber": [
+  "DATA AC POLNES TAHUN 2026.xlsx",
+  "JADWAL PERAWATAN TAHUN 2026.xlsx"
+ ],
+ "gedung": [
+  {
+   "kode": "ABI",
+   "nama": "Gedung Administrasi Bisnis",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Kelas 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 3",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 4",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 5",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 6",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kaprodi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 7 (1)",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 7 (2)",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 8 (1)",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 8 (2)",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Pengetikan",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Leb Pengetikan",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Leb Kantor",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Kantor",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Leb Kantor",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Leb Hibrid",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. leb Hibrid",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Teknik",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Admin, Teknisi, Kaprodi",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Admin, Teknisi, Kaprodi",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "LEL",
+   "nama": "Gedung Lab Teknik Elektro",
+   "kelompok": 1,
+   "is_lab": true,
+   "ac": [
+    {
+     "ruang": "Mikroprosesor",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Mikroprosesor",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Sistem Proteksi",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Sistem Proteksi",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kepala Leb",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tekniksi/Store",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "TUK",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Leb Mesin",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Leb Mesin",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Sharp",
+     "keterangan": null
+    },
+    {
+     "ruang": "Perancangan Listrik",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Sistem Control",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Sharp",
+     "keterangan": null
+    },
+    {
+     "ruang": "Leb LDA",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Leb Listrik Dasar & elektronika",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Leb Listrik Dasar & elektronika",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Leb LDA",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "LSI",
+   "nama": "Gedung Lab Teknik Sipil",
+   "kelompok": 1,
+   "is_lab": true,
+   "ac": [
+    {
+     "ruang": "Lab Instrumen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Samsung",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Instrumen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Ukur Tanah",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Ukur Tanah",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Hidrolika",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Hidrolika",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Sharp",
+     "keterangan": null
+    },
+    {
+     "ruang": "Koord. Lab",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Changhong",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "BSP",
+   "nama": "Gedung Bengkel Teknik Sipil",
+   "kelompok": 1,
+   "is_lab": true,
+   "ac": [
+    {
+     "ruang": "R. Lobby",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Instruktur Bengkel",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kord. Bengkel",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Changhong",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kord. Bengkel",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Teori",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. bahan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. x",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. X",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 1",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Juru Ukur Ja;lan",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Juru Gambar",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 6",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "BMB",
+   "nama": "Gedung Bengkel Mesin Bawah",
+   "kelompok": 1,
+   "is_lab": true,
+   "ac": [
+    {
+     "ruang": "R. Kepala Bengkel",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "teori Bengkel",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Teol Store",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Teol Store",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Material / Spare Part",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "BMA",
+   "nama": "Gedung Bengkel Mesin Atas",
+   "kelompok": 1,
+   "is_lab": true,
+   "ac": [
+    {
+     "ruang": "Tool Store Beng atas",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "TU3A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "TU3A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "TU3A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas Komputer",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas Komputer",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "LG",
+     "keterangan": null
+    },
+    {
+     "ruang": "TU2A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas B",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas C",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "kelas D",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas D",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "LMS",
+   "nama": "Gedung Lab Mesin",
+   "kelompok": 1,
+   "is_lab": true,
+   "ac": [
+    {
+     "ruang": "Kepala Lab",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Tool Store",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1 F",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas 1 F",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas 2 F",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "kelas 3 F",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas 4 f",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Pneumatic Hidrolik",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Mikrostruktur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelistrikan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "UjiBahan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "HMJ",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "CUB",
+   "nama": "Gedung Cubical",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Cubical 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. cubical 2",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Cubical 3",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Sharp",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "KRS",
+   "nama": "Gedung Kearsipan",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "Gudang BMN",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "LG",
+     "keterangan": null
+    },
+    {
+     "ruang": "Arsip Kepegawaian 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Arsip Kepegawaian 2",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Arsip Keuangan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "15 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kepala Kearsipan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Arsip Kontrak",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Arsip Keuangan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Arsip Kontak",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "ULT",
+   "nama": "Gedung Ultrakomtika",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Ultrakomtika",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "ADB",
+   "nama": "Gedung ADB",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Rapat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": "AC di Ruang ADB Tidak Digunakan Dan masih bagus"
+    },
+    {
+     "ruang": "R. Rapat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "IKA",
+   "nama": "Gedung IKA",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Ketua",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Admin",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "ICE",
+   "nama": "Gedung ICEE",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Kamar 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kamar 2",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kamar 3",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. kamar 4",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Tamu",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Tamu",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "KOP",
+   "nama": "Gedung Koperasi",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. kantor",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. kantor",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Yugo",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Yugo",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Fotocopy",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Changhong",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Wirausaha",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "SPI",
+   "nama": "Gedung SPI",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Ketua P4M",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Anggota",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "LSP",
+   "nama": "Gedung LSP",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Rapat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Admin",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ketua",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Arsip",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "OMR",
+   "nama": "Gedung Sekretariat Omaru",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "Sekretaris Omaru",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "DCR",
+   "nama": "Gedung Daycare",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Tidur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Tidur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Bermain",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Bermain",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "HEL",
+   "nama": "Gedung HMJ Elektro",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Hima Elektro",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "UPP",
+   "nama": "Gedung UPA PP",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Kantor",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kantor",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Teknisi/Alat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "PUT",
+   "nama": "Gedung PUT",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "kantor PUT",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "kantor PUT",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 2",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 2",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Gudang BMN",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "AUD",
+   "nama": "Gedung Audit",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Server",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "KTN",
+   "nama": "Gedung Kantin",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Kantin",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "TIB",
+   "nama": "Gedung TI (Baru)",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. GB 3",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. GB 3",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Admin ( GB 4)",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Admin ( GB 4)",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. GB 5",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R GB 5",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. HIMA",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. HIMA",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Laboraterium Grafika",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Laboraterium Grafika",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Multimedia",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Multimedia",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Cyber",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Cyber",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas Lt 2",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas LT 3",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas LT 3",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab IOT",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab IOT",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Komputasi",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Komputasi",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rekayasa",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rekayasa",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1 Lt 4",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1 Lt 4",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 2 Lt 4",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 3 Lt 4",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula TI",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula TI",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula TI",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula TI",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "HMJ",
+   "nama": "Gedung HMJ Polnes",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Aula HMJ",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula HMJ",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula HMJ",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula HMJ",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "AMD",
+   "nama": "ATM Mandiri",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. ATM Mandiri",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "ABS",
+   "nama": "ATM BSI",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. ATM BSI",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "KSR",
+   "nama": "KSR",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. KSR",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "MSJ",
+   "nama": "Masjid",
+   "kelompok": 1,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Masjid'",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "TIL",
+   "nama": "Gedung TI (Lama)",
+   "kelompok": 2,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R.Komputer 3",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Komputer 4",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Pantry",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Gudang",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Gudang",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Server",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. lab 5 Vis",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab 5 VIS",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Store Room",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Store Room",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Sharp",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Digital",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. lab Digital",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Komputer 2",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Komputer 2",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Leb Jarkom",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Komputer 1",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Komputer 1",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Musholla",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "ARS",
+   "nama": "Gedung Arsitek",
+   "kelompok": 2,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Arsip",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Perpustakaan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kajur",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. A.2",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 2.C",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 4.B",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 6.A",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 6.B",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 6. C",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 5.a",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 5.c",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 5.b",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab KOM",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab KOM",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab KOM",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Teknologi Material",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah Umum",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah Umum",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah Umum",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1 A",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Galeri",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 4 A",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "TMB",
+   "nama": "Gedung Teknik Mesin Alat Berat",
+   "kelompok": 2,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "Tool Store Beng atas",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tool Store Beng atas",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Ka. Prodi",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Ka. Prodi",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Dosen 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Akari",
+     "keterangan": null
+    },
+    {
+     "ruang": "TAB A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "TAB B",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "TAB C",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Perpustakaan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Simulator",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas E",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas E",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas F",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas F",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Dosen 2",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Dosen 2",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Training Room",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kelas D",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "PPM",
+   "nama": "Gedung PPMPP",
+   "kelompok": 2,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Ketua P4M",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Koordinator",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. .Admin",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "PAR",
+   "nama": "Gedung Pariwisata",
+   "kelompok": 2,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "Kantor Jurusan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kantor Jurusan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Sharp",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Prodi/",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Prodi/",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Novotel",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sheraton",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sheraton",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Garuda",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Loby",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Loby",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kitchen",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting Room",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting Room",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting Room",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kamar Hotel 202",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kamar Hotel 201",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Gudang",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 03",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 04",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Pastry",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 05",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 05",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 06",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 06",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 07",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 07",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.08",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 08",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "DES",
+   "nama": "Gedung Desain",
+   "kelompok": 2,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Jurusan Desaian",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Kom (1)",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Bengkel",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Bengkel 2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Struktural",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 3 A",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 3",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas VA",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 5 B",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 8 A",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 8 B",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Gedung",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "KPS",
+   "nama": "Gedung Kantor Pusat",
+   "kelompok": 2,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Keuangan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Keuangan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Keuangan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Keuangan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Keuangan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kabag Umum",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Wadir 2",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staf Pelayanan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lobi lt 1",
+     "lantai": null,
+     "jenis": "Standing",
+     "kapasitas": "5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lobi lt 1",
+     "lantai": null,
+     "jenis": "Standing",
+     "kapasitas": "5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Akademik",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Akademik",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Akademik",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kabag Akademik",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kasub Akademik",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Wadir 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Wadir 3",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kepegawaian",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kepegawaian",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Arsip Kepegawaian",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staf Humas",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Admin Kerjasama",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. wadir 4",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat Direktur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat Direktur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sekretaris Direktur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Tamu Direktur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Direktur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Studio",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Satgas PPKPT",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kemahasiswaan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting Kemhasiswaan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat Umum",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Senat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Sharp",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting Senat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "LG",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Rapat Lt 4",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Rapat Lt 4",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Rapat Lt 4",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Rapat Lt 4",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Rapat Lt 4",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Rapat Lt 4",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. BMN",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. BMN",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rumah Tangga",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rumah Tangga",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Kasubag Umum",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staf BMN",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Server",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Server",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staf TIK",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staf TIK",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Akari",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staf TIK",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staf TIK",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staf TIK",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Gudang AC",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Darma wanita",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R, Kesehatan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "BHS",
+   "nama": "Gedung UPA Bahasa",
+   "kelompok": 2,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Kordinator",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staff Room",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Staff Room",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sekretaris",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kepala Pusat P3M",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. PUIK",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab C",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab B",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Perencanaan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. bagian Perencanaan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Pudir",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KUPT. Bahasa",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Pusat Urusan dan Kemitraan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Subag keuangan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "TEL",
+   "nama": "Gedung Teknik Elektro",
+   "kelompok": 3,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "El 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "El 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "EL3",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Ketua Jurusan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Jurusan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Admin",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "EL 5",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "EL 6",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Rapat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Rapat",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Server",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "EL 7",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "EL 8",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "EL 9",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "EL 9",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Perpustakan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Perpustakan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "TIK",
+   "nama": "Gedung Lab Komputer (UPA TIK)",
+   "kelompok": 3,
+   "is_lab": true,
+   "ac": [
+    {
+     "ruang": "R. Teknisi",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Koordinator Lab",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Changhong",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab B",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab B",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab B",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab C",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab C",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab D",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab D",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab D",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab E",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab E",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Perbaikan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "LG",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "BEL",
+   "nama": "Gedung Bengkel Teknik Elektro",
+   "kelompok": 3,
+   "is_lab": true,
+   "ac": [
+    {
+     "ruang": "Material",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Motor Stater",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tool Store",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Dosen",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Dosen",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Dosen",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "PLC",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "PLC",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "SPL",
+   "nama": "Gedung Lama Teknik Sipil",
+   "kelompok": 3,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. 32.1.06",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.1.04",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.32.1.03",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.1.07",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Sharp",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.32.1.09",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Hima",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "LG",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.2.09",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.2.05",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.2.05",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.2.08",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.2.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.2.03",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.32.2.02",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 32.2.01",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "MAR",
+   "nama": "Gedung Kemaritiman",
+   "kelompok": 3,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "Reading room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lecture's room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lecture's room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Computer",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Batalyon room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Batalyon room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Multipurpose",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Multipurpose",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "QMR",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Auditorium",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Auditorium",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Auditorium",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Auditorium",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Auditorium",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "workshop Technical",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Head Of eingenering",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Examnation room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Marching room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Marching room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Marching room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Control Room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 1",
+     "jenis": "Outdoor VRV",
+     "kapasitas": "20 HP",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 1",
+     "jenis": "Outdoor VRV",
+     "kapasitas": "20 HP",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Marching Room",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Unit Usaha (KOPERASI)",
+     "lantai": "Lantai 1",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 202",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 203",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KPNK (Administrasi)",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KPNK (Leb Komputer)",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.201",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.204",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Head gr The KPNKK (Laboratry)",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Departement (Head)",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting Room",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Study Program",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. CBT",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 205",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 206",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. languange Room",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 207",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.208",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Musholla",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Gudang",
+     "lantai": "Lantai 2",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 2",
+     "jenis": "Outdoor VRV",
+     "kapasitas": "14 HP",
+     "merek": null,
+     "keterangan": null
+    },
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 2",
+     "jenis": "Outdoor VRV",
+     "kapasitas": "18 HP",
+     "merek": null,
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Technical Admin",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 301",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Phsic Lab",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.Chemistry",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 302",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Control Lab",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.303",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Warhpuse",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Thermodunamic",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Head of enginering",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Departement",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Departement",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Head of Nautica",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Nautica Administrasi",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.307",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 305",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 308",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 306",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Computer Lab",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. maritim Lab",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. maritim Lab",
+     "lantai": "Lantai 3",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 3",
+     "jenis": "Outdoor VRV",
+     "kapasitas": "20 HP",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 3",
+     "jenis": "Outdoor VRV",
+     "kapasitas": "20 HP",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas Lt 4",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. lab Listrik & elektronika",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. lab navigasi",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Permesinan",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Eingine Simulator",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Eingine Simulator",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.CBT",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka Leb Teknika",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 4",
+     "jenis": "Outdoor VRV",
+     "kapasitas": "14 HP",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 4",
+     "jenis": "Outdoor VRV",
+     "kapasitas": "18 HP",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka Leb Nautika",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. GMDSS Simulator",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. GMDSS Simulator",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka lab Rader",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab menjangka Peta",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Stabilitas & Kargo Handling",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas Lt 4",
+     "lantai": "Lantai 4",
+     "jenis": "VRV",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Bridge Simulator lorong 1",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Instruktur ( SIM)",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "AUX Bridge 1",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "AUX Bridge 2",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "AUX Bridge 3",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lorong 2",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "Bridge SIM",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "CPU Simulator",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "PRP",
+   "nama": "Gedung Perpustakaan",
+   "kelompok": 3,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Skrikpsi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Admin Perpustakaan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kepala UPA Perpustakaan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Toshiba",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sirkulasi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sirkulasi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sirkulasi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sirkulasi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas Kimia",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas Kimia",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Komputer",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Office",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "SPB",
+   "nama": "Gedung Teknik Sipil Baru",
+   "kelompok": 3,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R.83.1.07",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.07",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka Prodi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.09",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.09",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. PSDA Pusat Studi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.1.06",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.1.06",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.1.04",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.1.03",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.1.02",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.1.02",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.02.03",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.02.03",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.02.03",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kajur",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.06",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.83.1.06",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Musholla Lt 2",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Musholla Lt 2",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.07",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.08",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.10",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.09",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.06",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.11",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.11",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.04",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.04",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.05",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.03",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.02",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.02",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.01",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 83.3.01",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "TMS",
+   "nama": "Gedung Teknik Mesin",
+   "kelompok": 4,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "Ketua Jurusan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Meeting Room",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Sekretaris Jurusan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Dapur",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Komputr",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Komputr",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas A",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas B",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas C",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas C",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.Dosen",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "kantor Jurusan",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Ketua Prodi",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.Admin",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas D",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "LG",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. kelas E",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas G",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas G",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas komputer",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas komputer",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas Studi",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas Studi",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas 1",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas H",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas H",
+     "lantai": null,
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Daikin",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "TKM",
+   "nama": "Gedung Teknik Kimia",
+   "kelompok": 4,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "Ketua Jurusan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. ka. Prodi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Teknisi di Analisis",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab kontrol",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "RK.1.1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "RK. 1.2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "RK. 1.3",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "RK. 2.1",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "RK. 2.2",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "RK. 2.3",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Sek. TUK",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kepala Leb",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "RL.25",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 4",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 4",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting/Rapat",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Meeting/Rapat",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Instrument",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Instrument",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Instrument",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 3",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 3",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Timbang",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Timbang",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Timbang",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Perpustakaan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen 2",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "LG",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RL.2.5",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "AKP",
+   "nama": "Gedung Akuntansi Perbankan",
+   "kelompok": 4,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Dosen KP-01",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen KP-01",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "0,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen KP 02",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KP-07",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KP-08",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KP-09",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KP-10",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KP-04",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KP-06",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KP-03",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KP-05",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen KP - 03",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen KP - 03",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-06",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-06",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-03",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-03",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-05",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-05",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-04",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-02",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-02",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-07",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-07",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-01",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-01",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-08",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah AM-08",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka Prodi D4 AM",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka Prodi D4 AM",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kesekretariatan",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kesekretariatan",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Laboraterium SIA",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Laboraterium SIA",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Bank Mini",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Bank Mini",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Akuntansi Lantai 3",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Akuntansi Lantai 3",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Akuntansi Lantai 3",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Aula Akuntansi Lantai 3",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Mushola Pria",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Mushola Wanita",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Pengauditan",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Pengauditan",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Perpajakan",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Lab Perpajakan",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kantor Lab",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "AKT",
+   "nama": "Gedung Akuntansi",
+   "kelompok": 4,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "R. Kelas E 16",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 21",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 20",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 19",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E19",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 18",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 18",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 17",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 22",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 28",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 23",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 27",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 27",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 26",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kelas E 26",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Akuntansi",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "Lab Akuntansi",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. E 10",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. E 10",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. E 10",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen (ex.Admin)",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen (ex.Admin)",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. E 25",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Sekjur",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1,5 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R, kajur",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kajur",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka Prodi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka Prodi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Ka Prodi",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Administrasi Jurusan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Administrasi Jurusan",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. HIMA",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Rapat/Meeting",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R Rapat Meeting",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "nama": "Gedung D4",
+   "kelompok": 4,
+   "is_lab": false,
+   "ac": [
+    {
+     "ruang": "Tanpa nama ruang",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. S2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. 1",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Manajemen Pemasaran",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Manajemen Pemasaran",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Manajemen Pemasaran",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah S2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah S2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah S2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Kuliah S2",
+     "lantai": "Lantai 1",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. James L Hesket",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. James L Hesket",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. J.N Kepfere",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. A. Parasuraman",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. David Aaker",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. HMJ",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KevinLane Keller",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. KevinLane Keller",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Philip Kotler",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Philip Kotler",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. EJ. Mcchary",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. EJ. Mcchary",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Petter Drucker",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Petter Drucker",
+     "lantai": "Lantai 2",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.1",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.1",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.2",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.2",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.3",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.3",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.4",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.4",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.9",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.5",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.5",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.6",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.6",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.7",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.7",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R.RK.3.8",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.3.8",
+     "lantai": "Lantai 3",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.4.1",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.4.2",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.4.3",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. RK.4.4",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. Dosen",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "1 PK",
+     "merek": "Samsung",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. A",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. A",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. B",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. B",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. C",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    },
+    {
+     "ruang": "R. D",
+     "lantai": "Lantai 4",
+     "jenis": "Split",
+     "kapasitas": "2 PK",
+     "merek": "Panasonic",
+     "keterangan": null
+    }
+   ]
+  }
+ ]
+}

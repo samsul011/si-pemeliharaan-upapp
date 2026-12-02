@@ -1,0 +1,125 @@
+@import 'tailwindcss';
+/* Huruf Plus Jakarta Sans disimpan di aplikasi (tidak perlu internet), dipakai di halaman masuk. */
+@import '@fontsource-variable/plus-jakarta-sans';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+/*
+ * Huruf memakai font bawaan perangkat agar aplikasi tetap tampil rapi
+ * walaupun server kampus tidak terhubung ke internet.
+ */
+@theme {
+    --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+    --color-hijau-tua: #0b3b26;
+    --color-hijau-tua-2: #134d33;
+    --color-hijau: #12804a;
+    --color-hijau-gelap: #0e6b3d;
+    --color-mint: #7fe0b0;
+    --color-muda: #ddf3e6;
+    --color-latar: #eef3f0;
+    --color-garis: #d6e2db;
+    --color-teks: #10231a;
+    --color-redup: #52635a;
+}
+
+@layer base {
+    body {
+        @apply bg-latar text-teks antialiased;
+    }
+
+    :focus-visible {
+        @apply outline-3 outline-offset-2 outline-mint;
+    }
+}
+
+@layer components {
+    /* Halaman masuk: kartu kaca di atas foto kampus. Warna aksen tombol: #b5e06b. */
+    .kartu-kaca {
+        color: #fff;
+        background: rgb(255 255 255 / 0.13);
+        border: 1px solid rgb(255 255 255 / 0.28);
+        border-radius: 1.75rem;
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+    }
+    .isian-kaca {
+        width: 100%;
+        height: 3.125rem;
+        padding: 0 1rem;
+        border: 2px solid transparent;
+        border-radius: 0.875rem;
+        background: rgb(255 255 255 / 0.94);
+        color: var(--color-hijau-tua);
+        font-size: 1rem;
+    }
+    .isian-kaca:focus {
+        outline: none;
+        border-color: #b5e06b;
+        box-shadow: 0 0 0 4px rgb(181 224 107 / 0.4);
+    }
+    .isian-kaca[aria-invalid="true"] { border-color: #fca5a5; }
+    .tombol-aksen {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.6rem;
+        height: 3.375rem;
+        border-radius: 0.875rem;
+        background: #b5e06b;
+        color: var(--color-hijau-tua);
+        font-size: 1.0625rem;
+        font-weight: 800;
+        cursor: pointer;
+    }
+    .tombol-aksen:hover { background: #c6ea86; }
+    .tombol-aksen:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+    /* Motif latar area isi. Gambar diisi dari layouts/app.blade.php (atribut style). */
+    .latar-motif {
+        background-position: right top, left bottom;
+        background-size: min(560px, 80vw) auto, min(440px, 70vw) auto;
+        background-repeat: no-repeat;
+        min-height: calc(100vh - 4rem); /* ponsel: tinggi layar dikurangi bilah atas */
+    }
+    @media (width >= 48rem) {
+        .latar-motif { min-height: 100vh; }
+    }
+
+    .kartu {
+        @apply rounded-2xl border border-garis bg-white p-5 shadow-sm;
+    }
+
+    .tombol {
+        @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-hijau px-5 font-semibold text-white transition hover:bg-hijau-gelap disabled:opacity-60;
+    }
+
+    .isian {
+        @apply block min-h-11 w-full rounded-xl border border-garis bg-white px-3 text-base text-teks placeholder:text-redup/70 focus:border-hijau focus:ring-2 focus:ring-mint focus:outline-none;
+    }
+
+    .tombol-garis {
+        @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-garis bg-white px-4 font-semibold text-teks transition hover:border-hijau hover:text-hijau-tua;
+    }
+
+    .tautan {
+        @apply font-semibold text-hijau-gelap underline-offset-2 hover:underline;
+    }
+
+    .tabel {
+        @apply w-full text-left text-sm;
+    }
+
+    .tabel th {
+        @apply border-b border-garis bg-latar/60 px-3 py-2.5 font-semibold whitespace-nowrap text-redup;
+    }
+
+    .tabel td {
+        @apply border-b border-garis px-3 py-2.5 align-top;
+    }
+
+    .label {
+        @apply mb-1.5 block text-sm font-semibold text-teks;
+    }
+}
